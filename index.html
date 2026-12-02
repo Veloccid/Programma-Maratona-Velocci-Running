@@ -498,7 +498,7 @@
 // ── AGGIORNAMENTO ─────────────────────────────────────
 // Ogni nuova versione del file cambia APP_VERSION. Il pulsante scarica la pagina
 // senza cache, confronta la versione e ricarica. Le spunte restano: sono salvate a parte.
-const APP_VERSION='2026-11-24.3';
+const APP_VERSION='2026-12-02.1';
 (function(){
   const p=new URLSearchParams(location.search);
   if(p.has('v') && !p.has('code')) history.replaceState({},'',location.pathname);
@@ -737,13 +737,13 @@ const W = [
   ]},
   {block:'Roma 2027',label:'Roma 3/17 — Base',start:'2026-11-30',end:'2026-12-06',s:[
     {day:'LUN',date:'2026-11-30',text:'Palestra · scheda A o C',type:'gym',km:0,n:'Parte alta, zero gambe · card Palestra'},
-    {day:'MAR',date:'2026-12-01',text:'Facile 8km + 6 allunghi',type:'easy',km:8,n:'allunghi: 20" in progressione, recupero completo'},
+    {day:'MAR',date:'2026-12-01',text:'Corsa saltata · gambe dopo il Monte Viglio',type:'rest',km:0,n:'raffreddore lunedì e indolenzimento da discesa: giusto non correre'},
     {day:'MAR',date:'2026-12-01',text:'Palestra sera · scheda B',type:'gym',km:0,n:'Gambe 4×8 + spinta · card Palestra'},
-    {day:'MER',date:'2026-12-02',text:'Facile 9km',type:'easy',km:9},
-    {day:'MER',date:'2026-12-02',text:'Tennis',type:'tennis',km:0},
+    {day:'MER',date:'2026-12-02',text:'Niente corsa · gambe ancora indolenzite',type:'rest',km:0,n:'camminata di 20–30\' se ti va: aiuta più del divano'},
+    {day:'MER',date:'2026-12-02',text:'Tennis · leggero o salta',type:'tennis',km:0,n:'solo se camminando le gambe non fanno male e il raffreddore è solo naso e gola'},
     {day:'GIO',date:'2026-12-03',text:'Riposo totale',type:'rest',km:0},
-    {day:'VEN',date:'2026-12-04',text:'Facile 6km',type:'easy',km:6},
-    {day:'SAB',date:'2026-12-05',text:'Lungo lento 16km',type:'long',km:16,n:'traccia 01 · 5:40–6:00/km'},
+    {day:'VEN',date:'2026-12-04',text:'Facile 6km · test gambe',type:'easy',km:6,n:'6:00–6:20/km. Se scendendo le scale fa ancora male: 30\' di camminata, niente corsa'},
+    {day:'SAB',date:'2026-12-05',text:'Lungo lento 14km',type:'long',km:14,n:'ridotto da 16 · traccia 01 corta (12,6) + 1,5 · 5:50–6:10/km · solo se venerdì è andato bene'},
     {day:'DOM',date:'2026-12-06',text:'Riposo totale',type:'rest',km:0},
   ]},
   {block:'Roma 2027',label:'Roma 4/17 — Base',start:'2026-12-07',end:'2026-12-13',s:[
