@@ -481,8 +481,8 @@
         <div class="p-unit">min/km</div><div class="p-fin">sub 3:40</div>
       </div>
       <div class="pace-box">
-        <div class="p-dist">Soglia</div><div class="p-val">4:55–5:00</div>
-        <div class="p-unit">min/km</div><div class="p-fin">da feb 4:50–4:55</div>
+        <div class="p-dist">Soglia</div><div class="p-val">4:50–4:55</div>
+        <div class="p-unit">min/km</div><div class="p-fin">aggiornata dopo la gara del 9/12</div>
       </div>
       <div class="pace-box">
         <div class="p-dist">1000 m</div><div class="p-val">4:40–4:45</div>
@@ -498,7 +498,7 @@
 // ── AGGIORNAMENTO ─────────────────────────────────────
 // Ogni nuova versione del file cambia APP_VERSION. Il pulsante scarica la pagina
 // senza cache, confronta la versione e ricarica. Le spunte restano: sono salvate a parte.
-const APP_VERSION='2026-12-05.1';
+const APP_VERSION='2026-12-10.1';
 (function(){
   const p=new URLSearchParams(location.search);
   if(p.has('v') && !p.has('code')) history.replaceState({},'',location.pathname);
@@ -601,7 +601,7 @@ const RULES = [
 
 const LIGHTS = [
   {id:'s1',date:'2026-12-19',name:'Lungo 22km, ultimi 4 a RM',ok:'Verde se tieni 5:10–5:15 con FC del tratto sotto 166'},
-  {id:'s2',date:'2027-01-12',name:"Soglia 2×15'",ok:'Verde se 5:00/km o meglio e la seconda non è più lenta'},
+  {id:'s2',date:'2027-01-12',name:"Soglia 2×15'",ok:'Verde se 4:55/km o meglio e la seconda non è più lenta'},
   {id:'s3',date:'2027-02-14',name:'Mezza a Fregene',ok:'≤1:44:00 sub 3:40 · 1:44–1:46 obiettivo 3:40–3:43 · oltre 1:46:30 obiettivo 3:45'},
 ];
 
@@ -759,7 +759,7 @@ const W = [
   ]},
   {block:'Roma 2027',label:'Roma 5/17 — Semaforo 1',start:'2026-12-14',end:'2026-12-20',s:[
     {day:'LUN',date:'2026-12-14',text:'Palestra · scheda A o C',type:'gym',km:0,n:'Parte alta, zero gambe · card Palestra'},
-    {day:'MAR',date:'2026-12-15',text:'Soglia 4×5\' · 4:55–5:00/km',type:'quality',km:11,n:'rec. 90" · 11km totali'},
+    {day:'MAR',date:'2026-12-15',text:'Soglia 4×5\' · 4:50–4:55/km',type:'quality',km:11,n:'rec. 90" · 11km totali · non più veloce di 4:50'},
     {day:'MAR',date:'2026-12-15',text:'Palestra sera · scheda B',type:'gym',km:0,n:'Gambe 4×6 + spinta · card Palestra'},
     {day:'MER',date:'2026-12-16',text:'Facile 11km',type:'easy',km:11},
     {day:'MER',date:'2026-12-16',text:'Tennis',type:'tennis',km:0},
@@ -781,7 +781,7 @@ const W = [
   ]},
   {block:'Roma 2027',label:'Roma 7/17 — Costruzione',start:'2026-12-28',end:'2027-01-03',s:[
     {day:'LUN',date:'2026-12-28',text:'Palestra · scheda A o C',type:'gym',km:0,n:'Parte alta, zero gambe · card Palestra'},
-    {day:'MAR',date:'2026-12-29',text:'Soglia 3×8\' · 4:55–5:00/km',type:'quality',km:12,n:'rec. 2\' · 12km totali'},
+    {day:'MAR',date:'2026-12-29',text:'Soglia 3×8\' · 4:50–4:55/km',type:'quality',km:12,n:'rec. 2\' · 12km totali'},
     {day:'MAR',date:'2026-12-29',text:'Palestra sera · scheda B',type:'gym',km:0,n:'Gambe 4×4-6 + spinta · card Palestra'},
     {day:'MER',date:'2026-12-30',text:'Medio 12km · 5:35–5:50/km',type:'medium',km:12,n:'tennis la sera: se le gambe sono pesanti, corri facile'},
     {day:'MER',date:'2026-12-30',text:'Tennis',type:'tennis',km:0},
@@ -803,7 +803,7 @@ const W = [
   ]},
   {block:'Roma 2027',label:'Roma 9/17 — Semaforo 2',start:'2027-01-11',end:'2027-01-17',s:[
     {day:'LUN',date:'2027-01-11',text:'Palestra · scheda A o C',type:'gym',km:0,n:'Parte alta, zero gambe · card Palestra'},
-    {day:'MAR',date:'2027-01-12',text:'Soglia 2×15\' · 5:00/km o meglio',type:'quality',km:13,n:'rec. 3\' · 🚦 SEMAFORO 2: seconda ripetuta non più lenta della prima'},
+    {day:'MAR',date:'2027-01-12',text:'Soglia 2×15\' · 4:55/km o meglio',type:'quality',km:13,n:'rec. 3\' · 🚦 SEMAFORO 2: seconda ripetuta non più lenta della prima'},
     {day:'MAR',date:'2027-01-12',text:'Palestra sera · scheda B',type:'gym',km:0,n:'Gambe 4×4-6 + spinta · card Palestra'},
     {day:'MER',date:'2027-01-13',text:'Medio 14km · 5:35–5:50/km',type:'medium',km:14,n:'tennis la sera: se le gambe sono pesanti, corri facile'},
     {day:'MER',date:'2027-01-13',text:'Tennis',type:'tennis',km:0},
