@@ -498,7 +498,7 @@
 // ── AGGIORNAMENTO ─────────────────────────────────────
 // Ogni nuova versione del file cambia APP_VERSION. Il pulsante scarica la pagina
 // senza cache, confronta la versione e ricarica. Le spunte restano: sono salvate a parte.
-const APP_VERSION='2026-12-10.2';
+const APP_VERSION='2026-12-11.1';
 (function(){
   const p=new URLSearchParams(location.search);
   if(p.has('v') && !p.has('code')) history.replaceState({},'',location.pathname);
@@ -753,9 +753,9 @@ const W = [
     {day:'MER',date:'2026-12-09',text:'Facile 9km',type:'easy',km:9,n:'5:50–6:20/km, FC sotto 150: davvero facile'},
     {day:'MER',date:'2026-12-09',text:'Tennis',type:'tennis',km:0},
     {day:'GIO',date:'2026-12-10',text:'Riposo totale',type:'rest',km:0},
-    {day:'VEN',date:'2026-12-11',text:'Facile 6km',type:'easy',km:6,n:'5:50–6:20/km · se fai palestra, solo parte alta'},
-    {day:'SAB',date:'2026-12-12',text:'Riposo · impegno',type:'rest',km:0,n:'sera senza alcol: domani c\'è il lungo'},
-    {day:'DOM',date:'2026-12-13',text:'Lungo lento 17km',type:'long',km:17,n:'spostato da sabato · traccia 01 + 0,5 · 5:50–6:10/km, FC sotto 155 · gel 40 g/ora'},
+    {day:'VEN',date:'2026-12-11',text:'Riposo · corsa spostata a domenica',type:'rest',km:0},
+    {day:'SAB',date:'2026-12-12',text:'Lungo lento 17km',type:'long',km:17,n:'traccia 01 + 0,5 · 5:50–6:10/km, FC sotto 155 · gel 40 g/ora · cena fuori ok, dopo il pranzo di recupero'},
+    {day:'DOM',date:'2026-12-13',text:'Facile 6km · recupero (facoltativo)',type:'easy',km:6,n:'i 6 di venerdì · 6:00–6:30/km, FC sotto 145 · salta se hai dormito poco o hai bevuto tanto'},
   ]},
   {block:'Roma 2027',label:'Roma 5/17 — Semaforo 1',start:'2026-12-14',end:'2026-12-20',s:[
     {day:'LUN',date:'2026-12-14',text:'Palestra · scheda A o C',type:'gym',km:0,n:'Parte alta, zero gambe · card Palestra'},
