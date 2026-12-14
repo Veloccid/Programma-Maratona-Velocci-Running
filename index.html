@@ -498,7 +498,7 @@
 // ── AGGIORNAMENTO ─────────────────────────────────────
 // Ogni nuova versione del file cambia APP_VERSION. Il pulsante scarica la pagina
 // senza cache, confronta la versione e ricarica. Le spunte restano: sono salvate a parte.
-const APP_VERSION='2026-12-11.1';
+const APP_VERSION='2026-12-14.1';
 (function(){
   const p=new URLSearchParams(location.search);
   if(p.has('v') && !p.has('code')) history.replaceState({},'',location.pathname);
@@ -769,24 +769,23 @@ const W = [
     {day:'DOM',date:'2026-12-20',text:'Riposo totale',type:'rest',km:0},
   ]},
   {block:'Roma 2027',label:'Roma 6/17 — Scarico feste',start:'2026-12-21',end:'2026-12-27',s:[
-    {day:'LUN',date:'2026-12-21',text:'Palestra · scheda A o C',type:'gym',km:0,n:'Parte alta, zero gambe · card Palestra'},
-    {day:'MAR',date:'2026-12-22',text:'5×3\' a 4:45/km',type:'quality',km:10,n:'rec. 2\' · 10km totali'},
-    {day:'MAR',date:'2026-12-22',text:'Palestra sera · scheda B',type:'gym',km:0,n:'Gambe 3×6 −10% + spinta · card Palestra'},
-    {day:'MER',date:'2026-12-23',text:'Facile 8km',type:'easy',km:8},
-    {day:'MER',date:'2026-12-23',text:'Tennis',type:'tennis',km:0},
-    {day:'GIO',date:'2026-12-24',text:'Riposo totale',type:'rest',km:0},
-    {day:'VEN',date:'2026-12-25',text:'Facile 6km',type:'easy',km:6,n:'Natale: se salta, nessun problema'},
-    {day:'SAB',date:'2026-12-26',text:'Lungo lento 16km',type:'long',km:16,n:'traccia 06 Villa Pamphilj'},
+    {day:'LUN',date:'2026-12-21',text:'5×3\' a 4:45/km',type:'quality',km:10,n:'anticipata da martedì per Milano · rec. 2\' · 10km totali'},
+    {day:'LUN',date:'2026-12-21',text:'Palestra sera · scheda A o C',type:'gym',km:0,n:'Parte alta, zero gambe · niente gambe questa settimana (scarico)'},
+    {day:'MAR',date:'2026-12-22',text:'Viaggio Milano · niente corsa',type:'rest',km:0,n:'10 ore di bus: scendi a ogni sosta e cammina 5 minuti, acqua e spuntini proteici'},
+    {day:'MER',date:'2026-12-23',text:'Rientro da Milano · niente corsa',type:'rest',km:0,n:'altre 10 ore di bus: stesse regole di ieri'},
+    {day:'GIO',date:'2026-12-24',text:'Facile 8km',type:'easy',km:8,n:'spostata da mercoledì · la mattina, per sciogliere le gambe dopo il bus · 6:00–6:20/km'},
+    {day:'VEN',date:'2026-12-25',text:'Facile 6km',type:'easy',km:6,n:'Natale, la mattina: se salta, nessun problema'},
+    {day:'SAB',date:'2026-12-26',text:'Lungo lento 16km',type:'long',km:16,n:'traccia 06 Villa Pamphilj · parti tardi se la sera prima hai fatto tardi · 5:50–6:10/km'},
     {day:'DOM',date:'2026-12-27',text:'Riposo totale',type:'rest',km:0},
   ]},
   {block:'Roma 2027',label:'Roma 7/17 — Costruzione',start:'2026-12-28',end:'2027-01-03',s:[
     {day:'LUN',date:'2026-12-28',text:'Palestra · scheda A o C',type:'gym',km:0,n:'Parte alta, zero gambe · card Palestra'},
-    {day:'MAR',date:'2026-12-29',text:'Soglia 3×8\' · 4:50–4:55/km',type:'quality',km:12,n:'rec. 2\' · 12km totali'},
-    {day:'MAR',date:'2026-12-29',text:'Palestra sera · scheda B',type:'gym',km:0,n:'Gambe 4×4-6 + spinta · card Palestra'},
-    {day:'MER',date:'2026-12-30',text:'Medio 12km · 5:35–5:50/km',type:'medium',km:12,n:'tennis la sera: se le gambe sono pesanti, corri facile'},
+    {day:'MAR',date:'2026-12-29',text:'Soglia 3×8\' · 4:50–4:55/km',type:'quality',km:12,n:'la mattina, prima della cena di stasera · rec. 2\' · 12km totali'},
+    {day:'MAR',date:'2026-12-29',text:'Palestra · scheda B, nel pomeriggio',type:'gym',km:0,n:'Gambe 4×4-6 + spinta, prima della cena. Se non ci stai, salta: nessun problema'},
+    {day:'MER',date:'2026-12-30',text:'Facile 10km',type:'easy',km:10,n:'era medio 12: dopo la cena di ieri solo facile, parti tardi, tanta acqua · 6:00–6:20/km'},
     {day:'MER',date:'2026-12-30',text:'Tennis',type:'tennis',km:0},
-    {day:'GIO',date:'2026-12-31',text:'Riposo totale',type:'rest',km:0},
-    {day:'VEN',date:'2027-01-01',text:'Facile 6km',type:'easy',km:6,n:'Capodanno: se salta, nessun problema'},
+    {day:'GIO',date:'2026-12-31',text:'Riposo totale',type:'rest',km:0,n:'Capodanno: poco alcol, acqua tra un bicchiere e l\'altro'},
+    {day:'VEN',date:'2027-01-01',text:'Facile 6km',type:'easy',km:6,n:'1° gennaio, tardi in mattinata: 6:00–6:30/km · se hai dormito poco, camminata'},
     {day:'SAB',date:'2027-01-02',text:'Lungo lento 24km',type:'long',km:24,n:'traccia 03 · gel 60 g/ora · notte lunga il 31? spostalo a domenica 3'},
     {day:'DOM',date:'2027-01-03',text:'Riposo totale',type:'rest',km:0},
   ]},
